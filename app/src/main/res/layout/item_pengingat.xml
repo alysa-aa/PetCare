@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="14dp"
+    android:background="@color/petcare_card"
+    android:elevation="3dp"
+    android:orientation="vertical"
+    android:padding="18dp">
+
+    <TextView
+        android:id="@+id/tvJenisPengingat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Vaksinasi"
+        android:textColor="@color/petcare_dark_blue"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvTanggalPengingat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Tanggal: 10/12/2026"
+        android:textColor="@color/petcare_text_secondary"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/tvWaktuPengingat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Waktu: 09:00"
+        android:textColor="@color/petcare_text_secondary"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/tvStatusPengingat"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="@color/petcare_light_blue"
+        android:padding="8dp"
+        android:text="Status: Aktif"
+        android:textColor="@color/petcare_dark_blue"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnEditPengingat"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:backgroundTint="@color/petcare_blue"
+            android:text="Edit"
+            android:textAllCaps="false"
+            android:textColor="@color/petcare_white" />
+
+        <Button
+            android:id="@+id/btnHapusPengingat"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:backgroundTint="@color/petcare_danger"
+            android:text="Hapus"
+            android:textAllCaps="false"
+            android:textColor="@color/petcare_white" />
+
+    </LinearLayout>
+
+</LinearLayout>

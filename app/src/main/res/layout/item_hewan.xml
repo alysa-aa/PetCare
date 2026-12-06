@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="14dp"
+    android:background="@color/petcare_card"
+    android:elevation="3dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="14dp">
+
+    <!-- Foto Hewan -->
+    <ImageView
+        android:id="@+id/imgFotoItemHewan"
+        android:layout_width="85dp"
+        android:layout_height="85dp"
+        android:background="@color/petcare_light_blue"
+        android:contentDescription="Foto hewan"
+        android:scaleType="centerCrop"
+        android:src="@android:drawable/ic_menu_gallery" />
+
+    <!-- Informasi Hewan -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvNamaHewan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nama Hewan"
+            android:textColor="@color/petcare_dark_blue"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvInfoHewan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="Kucing • Persia"
+            android:textColor="@color/petcare_text_secondary"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/tvBeratHewan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="7dp"
+            android:text="Berat: 3.5 kg"
+            android:textColor="@color/petcare_blue"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="Lihat detail  ›"
+            android:textColor="@color/petcare_dark_blue"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/petcare_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="28dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🐾"
+            android:textSize="65sp"
+            android:layout_marginTop="55dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PetCare"
+            android:textColor="@color/petcare_dark_blue"
+            android:textSize="34sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your Pet, Our Care."
+            android:textColor="@color/petcare_text_secondary"
+            android:textSize="14sp"
+            android:layout_marginBottom="45dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Selamat Datang!"
+            android:textColor="@color/petcare_text"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Silakan masuk ke akun PetCare kamu."
+            android:textColor="@color/petcare_text_secondary"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="25dp" />
+
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Masukkan email"
+            android:inputType="textEmailAddress"
+            android:padding="14dp"
+            android:backgroundTint="@color/petcare_blue"
+            android:textColor="@color/petcare_text"
+            android:textColorHint="@color/petcare_text_secondary" />
+
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Masukkan password"
+            android:inputType="textPassword"
+            android:padding="14dp"
+            android:layout_marginTop="15dp"
+            android:backgroundTint="@color/petcare_blue"
+            android:textColor="@color/petcare_text"
+            android:textColorHint="@color/petcare_text_secondary" />
+
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="LOGIN"
+            android:textColor="@color/petcare_white"
+            android:textStyle="bold"
+            android:backgroundTint="@color/petcare_blue"
+            android:layout_marginTop="30dp" />
+
+        <TextView
+            android:id="@+id/tvRegister"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Belum punya akun? Daftar sekarang"
+            android:textColor="@color/petcare_dark_blue"
+            android:textSize="14sp"
+            android:layout_marginTop="25dp" />
+
+    </LinearLayout>
+</ScrollView>

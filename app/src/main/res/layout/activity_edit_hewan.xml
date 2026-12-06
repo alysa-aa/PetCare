@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/petcare_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edit Data Hewan 🐾"
+            android:textColor="@color/petcare_dark_blue"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="20dp"
+            android:text="Perbarui informasi hewan kesayanganmu."
+            android:textColor="@color/petcare_text_secondary"
+            android:textSize="14sp" />
+
+        <!-- Foto Hewan -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/petcare_card"
+            android:elevation="3dp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <ImageView
+                android:id="@+id/imgEditFotoHewan"
+                android:layout_width="160dp"
+                android:layout_height="160dp"
+                android:background="@color/petcare_light_blue"
+                android:contentDescription="Foto hewan"
+                android:scaleType="centerCrop"
+                android:src="@android:drawable/ic_menu_camera" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:text="Foto Hewan"
+                android:textColor="@color/petcare_dark_blue"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="Pilih foto terbaru untuk hewanmu"
+                android:textColor="@color/petcare_text_secondary"
+                android:textSize="13sp" />
+
+            <Button
+                android:id="@+id/btnPilihEditFoto"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="@color/petcare_blue"
+                android:text="Ganti Foto Hewan"
+                android:textAllCaps="false"
+                android:textColor="@color/petcare_white"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- Form Informasi -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="12dp"
+            android:text="Informasi Hewan"
+            android:textColor="@color/petcare_dark_blue"
+            android:textSize="19sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etEditNamaHewan"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:backgroundTint="@color/petcare_primary"
+            android:hint="Nama hewan"
+            android:inputType="textCapWords"
+            android:padding="12dp"
+            android:textColor="@color/petcare_text"
+            android:textColorHint="@color/petcare_text_secondary" />
+
+        <EditText
+            android:id="@+id/etEditJenisHewan"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/petcare_primary"
+            android:hint="Jenis hewan"
+            android:inputType="textCapWords"
+            android:padding="12dp"
+            android:textColor="@color/petcare_text"
+            android:textColorHint="@color/petcare_text_secondary" />
+
+        <EditText
+            android:id="@+id/etEditRas"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/petcare_primary"
+            android:hint="Ras hewan"
+            android:inputType="textCapWords"
+            android:padding="12dp"
+            android:textColor="@color/petcare_text"
+            android:textColorHint="@color/petcare_text_secondary" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Tanggal lahir"
+            android:textColor="@color/petcare_dark_blue"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etEditTanggalLahir"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="6dp"
+            android:backgroundTint="@color/petcare_primary"
+            android:hint="Contoh: 15/05/2024"
+            android:inputType="date"
+            android:padding="12dp"
+            android:textColor="@color/petcare_text"
+            android:textColorHint="@color/petcare_text_secondary" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Jenis kelamin"
+            android:textColor="@color/petcare_dark_blue"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rgEditJenisKelamin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@color/petcare_light_blue"
+            android:orientation="horizontal"
+            android:padding="12dp">
+
+            <RadioButton
+                android:id="@+id/rbEditJantan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Jantan"
+                android:textColor="@color/petcare_text"
+                android:buttonTint="@color/petcare_dark_blue" />
+
+            <RadioButton
+                android:id="@+id/rbEditBetina"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="30dp"
+                android:text="Betina"
+                android:textColor="@color/petcare_text"
+                android:buttonTint="@color/petcare_dark_blue" />
+
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Berat badan"
+            android:textColor="@color/petcare_dark_blue"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etEditBerat"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="6dp"
+            android:backgroundTint="@color/petcare_primary"
+            android:hint="Berat badan (kg)"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:textColor="@color/petcare_text"
+            android:textColorHint="@color/petcare_text_secondary" />
+
+        <Button
+            android:id="@+id/btnSimpanEditHewan"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="@color/petcare_blue"
+            android:text="SIMPAN PERUBAHAN"
+            android:textAllCaps="false"
+            android:textColor="@color/petcare_white"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginBottom="12dp"
+            android:text="PetCare • Your Pet, Our Care."
+            android:textColor="@color/petcare_text_secondary"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+</ScrollView>

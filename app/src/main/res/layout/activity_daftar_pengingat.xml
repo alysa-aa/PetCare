@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/petcare_background"
+    android:padding="22dp">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pengingat Perawatan 🐾"
+        android:textColor="@color/petcare_dark_blue"
+        android:textSize="25sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvNamaHewanPengingat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Jadwal perawatan hewan"
+        android:textColor="@color/petcare_text_secondary"
+        android:textSize="14sp" />
+
+    <!-- Informasi Pengingat -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:background="@color/petcare_light_blue"
+        android:elevation="2dp"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Jaga kesehatan hewan kesayanganmu!"
+            android:textColor="@color/petcare_dark_blue"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="7dp"
+            android:text="Buat jadwal agar vaksinasi, pemberian obat, dan perawatan lainnya tidak terlewat."
+            android:textColor="@color/petcare_text"
+            android:textSize="13sp"
+            android:lineSpacingExtra="3dp" />
+
+    </LinearLayout>
+
+    <!-- Tombol Tambah -->
+    <Button
+        android:id="@+id/btnTambahPengingat"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="@color/petcare_blue"
+        android:text="+ Tambah Pengingat"
+        android:textAllCaps="false"
+        android:textColor="@color/petcare_white"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <!-- Judul Daftar -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:text="Daftar Jadwal"
+        android:textColor="@color/petcare_dark_blue"
+        android:textSize="19sp"
+        android:textStyle="bold" />
+
+    <!-- Daftar Pengingat -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="12dp"
+        android:layout_weight="1"
+        android:background="@color/petcare_card"
+        android:elevation="2dp"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/tvPengingatKosong"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="35dp"
+            android:gravity="center"
+            android:text="Belum ada jadwal pengingat.\nTambahkan jadwal perawatan pertamamu."
+            android:textColor="@color/petcare_text_secondary"
+            android:textSize="14sp"
+            android:lineSpacingExtra="4dp"
+            android:visibility="gone" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvDaftarPengingat"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:nestedScrollingEnabled="false" />
+
+    </LinearLayout>
+
+    <!-- Footer -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="center"
+        android:text="PetCare • Your Pet, Our Care."
+        android:textColor="@color/petcare_text_secondary"
+        android:textSize="11sp" />
+
+</LinearLayout>

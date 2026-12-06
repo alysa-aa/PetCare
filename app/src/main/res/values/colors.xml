@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Background -->
+    <color name="petcare_background">#F7F5EF</color>
+    <color name="petcare_cream">#F2EBDD</color>
+
+    <!-- Card -->
+    <color name="petcare_card">#FFFDF8</color>
+
+    <!-- Biru -->
+    <color name="petcare_primary">#A9C9E8</color>
+    <color name="petcare_light_blue">#DCEAF5</color>
+    <color name="petcare_blue">#789FC2</color>
+    <color name="petcare_dark_blue">#527694</color>
+
+    <!-- Teks -->
+    <color name="petcare_text">#34495E</color>
+    <color name="petcare_text_secondary">#8293A3</color>
+    <color name="petcare_white">#FFFFFF</color>
+
+    <!-- Status -->
+    <color name="petcare_success">#91B7A0</color>
+    <color name="petcare_danger">#D98F8F</color>
+
+</resources>
